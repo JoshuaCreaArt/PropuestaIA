@@ -1,0 +1,852 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Master Business Document | Agencia IA Premium V.FINAL</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@100;300;400;600;700;900&display=swap');
+        
+        :root {
+            --tech-glow: rgba(168, 85, 247, 0.5);
+            --sales-glow: rgba(59, 130, 246, 0.5);
+            --agency-glow: rgba(16, 185, 129, 0.5);
+            --alert-glow: rgba(239, 68, 68, 0.4);
+            --vip-glow: rgba(245, 158, 11, 0.5);
+        }
+
+        body { 
+            font-family: 'Inter', sans-serif; 
+            background-color: #020617;
+            color: #e2e8f0;
+        }
+
+        .glass-card {
+            background: rgba(15, 23, 42, 0.7);
+            backdrop-filter: blur(20px);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+        }
+
+        .neon-border-tech { border-top: 2px solid #a855f7; box-shadow: 0 4px 15px var(--tech-glow); }
+        .neon-border-sales { border-top: 2px solid #3b82f6; box-shadow: 0 4px 15px var(--sales-glow); }
+        .neon-border-agency { border-top: 2px solid #10b981; box-shadow: 0 4px 15px var(--agency-glow); }
+        .neon-border-alert { border-top: 2px solid #ef4444; box-shadow: 0 4px 15px var(--alert-glow); }
+        .neon-border-vip { border-top: 2px solid #f59e0b; box-shadow: 0 4px 15px var(--vip-glow); }
+
+        .progress-bar-container { 
+            background: rgba(15, 23, 42, 0.9); 
+            height: 14px; 
+            border-radius: 4px; 
+            overflow: hidden; 
+            display: flex; 
+            border: 1px solid rgba(255,255,255,0.1);
+        }
+        
+        .hero-bg {
+            background: radial-gradient(circle at top right, rgba(37, 99, 235, 0.15), transparent),
+                        radial-gradient(circle at bottom left, rgba(168, 85, 247, 0.15), transparent);
+        }
+
+        .label-tech { color: #a855f7; font-weight: 800; }
+        .label-sales { color: #3b82f6; font-weight: 800; }
+        .label-agency { color: #10b981; font-weight: 800; }
+        .label-ops { color: #94a3b8; font-weight: 800; }
+
+        .step-number {
+            background: linear-gradient(135deg, #3b82f6, #a855f7);
+            width: 32px;
+            height: 32px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 50%;
+            font-weight: 900;
+            font-size: 14px;
+        }
+
+        .seal-premium {
+            font-size: 8px;
+            border: 1px solid rgba(251, 191, 36, 0.4);
+            color: #fbbf24;
+            padding: 2px 6px;
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+            font-weight: 900;
+            border-radius: 2px;
+            display: inline-block;
+        }
+
+        .tech-table tr:hover { background: rgba(255,255,255,0.02); transition: 0.3s; }
+    </style>
+</head>
+<body class="antialiased">
+
+    <!-- BARRA DE CONTROL -->
+    <nav class="sticky top-0 z-50 w-full border-b border-white/10 bg-slate-950/90 backdrop-blur-xl px-6 py-4">
+        <div class="max-w-7xl mx-auto flex justify-between items-center">
+            <div class="flex items-center space-x-3">
+                <div class="w-3 h-3 rounded-full bg-emerald-500 shadow-[0_0_10px_#10b981] animate-pulse"></div>
+                <span class="text-[11px] font-black uppercase tracking-[0.3em] text-white">MASTER BUSINESS DOCUMENT • V.FINAL</span>
+            </div>
+            <div class="hidden md:block text-[10px] font-bold text-slate-500 uppercase tracking-[0.4em]">
+                Bogotá, Colombia • Arquitectura, Operaciones y Blindaje
+            </div>
+        </div>
+    </nav>
+
+    <!-- CABECERA: ARQUITECTURA DE VALOR -->
+    <header class="relative py-32 hero-bg overflow-hidden border-b border-white/5">
+        <div class="max-w-7xl mx-auto px-6 relative z-10">
+            <div class="flex flex-col items-center text-center">
+                <div class="mb-8 p-1 px-4 bg-white/5 border border-white/10 rounded-full inline-flex items-center space-x-2">
+                    <i class="fa-solid fa-microchip text-blue-400 text-[10px]"></i>
+                    <span class="text-[10px] font-black uppercase tracking-widest text-slate-400">Ingeniería Audiovisual High-Ticket</span>
+                </div>
+                <h1 class="text-6xl md:text-9xl font-black tracking-tighter text-white mb-6 leading-none uppercase">
+                    Mina de <br><span class="text-blue-500">Oro Digital</span>
+                </h1>
+                <p class="text-xl md:text-3xl font-light text-slate-300 max-w-4xl italic leading-relaxed">
+                    "No somos una agencia genérica de automatización; entregamos un producto artesanal impulsado por tecnología de vanguardia y estricto Criterio Humano."
+                </p>
+            </div>
+        </div>
+        <div class="absolute inset-0 bg-[url('https://www.transparenttextures.com/patterns/grid-me.png')] opacity-10 pointer-events-none"></div>
+    </header>
+
+    <!-- FASE 0 (ORDEN CRONOLÓGICO: EL PRIMER PASO) -->
+    <section class="py-24 max-w-7xl mx-auto px-6 border-b border-white/5">
+        <div class="flex items-center space-x-6 mb-16">
+            <h2 class="text-xs font-black uppercase tracking-[0.5em] text-slate-500">El Primer Paso del Cliente</h2>
+            <div class="h-px flex-1 bg-gradient-to-r from-white/20 to-transparent"></div>
+        </div>
+        <h3 class="text-4xl font-black text-white mb-6 text-center uppercase tracking-tighter">Fase 0: Auditoría de Identidad & Onboarding</h3>
+        <p class="text-center text-sm text-slate-400 mb-16 max-w-2xl mx-auto italic">
+            El trabajo fundacional. Antes de cualquier suscripción mensual, preparamos el ecosistema tecnológico de la marca.
+        </p>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-12">
+            <div class="bg-white/5 border border-white/10 p-10 rounded-3xl relative overflow-hidden">
+                <div class="step-number absolute top-4 right-4 text-xs">1</div>
+                <h5 class="text-white font-black mb-4 uppercase text-sm">Diseño de Activo Digital</h5>
+                <p class="text-xs text-slate-400 leading-relaxed italic text-balance">
+                    No usamos avatares genéricos. Construimos un modelo digital único basado en la identidad real del cliente (rostro, vestuario y lenguaje corporal).
+                </p>
+            </div>
+            <div class="bg-white/5 border border-white/10 p-10 rounded-3xl relative overflow-hidden">
+                <div class="step-number absolute top-4 right-4 text-xs">2</div>
+                <h5 class="text-white font-black mb-4 uppercase text-sm">Ingeniería de Voz Neural</h5>
+                <p class="text-xs text-slate-400 leading-relaxed italic text-balance">
+                    Clonación hiperrealista de la voz original del cliente, configurada con su tono, pausas y acento local para garantizar autenticidad. (Incluye hasta 2 pruebas de calibración).
+                </p>
+            </div>
+            <div class="bg-white/5 border border-white/10 p-10 rounded-3xl relative overflow-hidden">
+                <div class="step-number absolute top-4 right-4 text-xs">3</div>
+                <h5 class="text-white font-black mb-4 uppercase text-sm">Arquitectura de Marca</h5>
+                <p class="text-xs text-slate-400 leading-relaxed italic text-balance">
+                    Programación del perfil del cliente en nuestros motores de IA para asegurar que cada video futuro respete la colorimetría y estética de su empresa.
+                </p>
+            </div>
+        </div>
+        <div class="mt-12 p-8 glass-card rounded-3xl border border-blue-500/30 text-center shadow-[0_0_30px_rgba(59,130,246,0.1)]">
+            <p class="text-sm font-bold text-white uppercase tracking-widest italic">Inversión de Instalación y Diseño de Activos (PAGO ÚNICO NO REEMBOLSABLE): <span class="text-blue-400 font-black text-xl ml-2">$350.000 COP</span></p>
+        </div>
+    </section>
+
+    <!-- ANATOMÍA FINANCIERA COMPARATIVA (LA TABLA MENSUAL) -->
+    <section class="py-32 bg-slate-950 border-b border-white/10">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center mb-20">
+                <h2 class="text-4xl font-black text-white mb-4 tracking-tighter uppercase">Anatomía Financiera Mensual</h2>
+                <p class="text-slate-500 text-xs font-bold uppercase tracking-[0.4em]">Embudo de Pagos con Estricta Disciplina Matemática (Riesgo Cero)</p>
+            </div>
+
+            <div class="glass-card rounded-[2.5rem] overflow-hidden shadow-2xl">
+                <div class="overflow-x-auto">
+                    <table class="w-full text-left text-xs md:text-sm tech-table border-collapse">
+                        <thead>
+                            <tr class="bg-white/5 text-[11px] font-black uppercase tracking-widest text-slate-500 border-b border-white/10">
+                                <th class="p-8">Estructura del Servicio</th>
+                                <th class="p-8 text-emerald-400 border-l border-white/5 uppercase">Plan Esencial</th>
+                                <th class="p-8 text-blue-400 border-l border-white/5 uppercase">Plan Profesional</th>
+                                <th class="p-8 text-amber-500 border-l border-white/5 uppercase">Plan Corporativo</th>
+                            </tr>
+                        </thead>
+                        <tbody class="text-slate-300">
+                            <!-- FASE 0 INTEGRADA EN TABLA COMO REFERENCIA -->
+                            <tr class="bg-blue-500/5">
+                                <td class="p-8">
+                                    <span class="text-blue-300 font-black uppercase text-[10px]">Inversión de Apertura (Fase 0)</span>
+                                    <p class="text-[10px] text-slate-400 mt-1 italic">Clonación de identidad y set-up técnico (Pago Único).</p>
+                                </td>
+                                <td class="p-8 border-l border-white/5 font-black text-center text-blue-200">$350.000</td>
+                                <td class="p-8 border-l border-white/5 font-black text-center text-blue-200">$350.000</td>
+                                <td class="p-8 border-l border-white/5 font-black text-center text-blue-200">$350.000</td>
+                            </tr>
+                            <!-- PRECIO MENSUAL -->
+                            <tr>
+                                <td class="p-8 font-bold text-white uppercase text-[10px] tracking-widest text-emerald-400">1. Ingreso Mensual (Facturación)</td>
+                                <td class="p-8 border-l border-white/5 font-black text-2xl tracking-tighter text-white">$1.200.000</td>
+                                <td class="p-8 border-l border-white/5 font-black text-2xl tracking-tighter text-white">$1.900.000</td>
+                                <td class="p-8 border-l border-white/5 font-black text-2xl tracking-tighter text-white">$3.150.000</td>
+                            </tr>
+                            <!-- CANON TECNOLOGÍA -->
+                            <tr class="bg-purple-500/5 border-t border-white/5">
+                                <td class="p-8">
+                                    <span class="label-tech uppercase text-[10px]">(-) Canon Tecnológico / Licenciamiento IP</span>
+                                    <p class="text-[10px] text-slate-400 mt-1 italic">Cubre suscripciones IA y R&D.</p>
+                                </td>
+                                <td class="p-8 border-l border-white/5 font-bold text-center text-purple-300">-$350.000</td>
+                                <td class="p-8 border-l border-white/5 font-bold text-center text-purple-300">-$350.000</td>
+                                <td class="p-8 border-l border-white/5 font-bold text-center text-purple-300">-$350.000</td>
+                            </tr>
+                            <!-- MANUFACTURA -->
+                            <tr>
+                                <td class="p-8">
+                                    <span class="label-ops uppercase text-[10px]">(-) Manufactura Externa</span>
+                                    <p class="text-[10px] text-slate-400 mt-1 italic">Edición técnica a $25.000 COP/h.</p>
+                                </td>
+                                <td class="p-8 border-l border-white/5 text-center">
+                                    20h <br><span class="font-bold text-amber-300">(-$500.000)</span>
+                                </td>
+                                <td class="p-8 border-l border-white/5 text-center">
+                                    40h <br><span class="font-bold text-amber-300">(-$1.000.000)</span>
+                                </td>
+                                <td class="p-8 border-l border-white/5 text-center">
+                                    75h <br><span class="font-bold text-amber-300">(-$1.875.000)</span>
+                                </td>
+                            </tr>
+                            <!-- GESTIÓN DIANA -->
+                            <tr>
+                                <td class="p-8">
+                                    <span class="label-sales uppercase text-[10px]">(-) Comisión Comercial Diana (10%)</span>
+                                    <p class="text-[10px] text-slate-400 mt-1 italic">Comisión mensual recurrente.</p>
+                                </td>
+                                <td class="p-8 border-l border-white/5 font-bold text-blue-300 text-center">-$120.000</td>
+                                <td class="p-8 border-l border-white/5 font-bold text-blue-300 text-center">-$190.000</td>
+                                <td class="p-8 border-l border-white/5 font-bold text-blue-300 text-center">-$315.000</td>
+                            </tr>
+                            <!-- UTILIDAD NETA -->
+                            <tr class="bg-emerald-500/10 text-emerald-400 font-black border-t border-emerald-500/30">
+                                <td class="p-8 uppercase tracking-widest italic">(=) Ganancia Bruta (EBITDA)</td>
+                                <td class="p-8 border-l border-emerald-500/20 text-center text-xl">$230.000</td>
+                                <td class="p-8 border-l border-emerald-500/20 text-center text-xl">$360.000</td>
+                                <td class="p-8 border-l border-emerald-500/20 text-center text-xl">$610.000</td>
+                            </tr>
+                            <!-- REPARTO FINAL -->
+                            <tr class="bg-slate-900 border-t border-white/10">
+                                <td class="p-6">
+                                    <span class="text-[10px] font-bold uppercase text-slate-500 italic block mb-1">Reparto Societario y Fondos</span>
+                                    <span class="text-[9px] text-slate-400 block pr-4">Nota legal: Los porcentajes de los socios (60% y 40%) se calculan <strong>sobre la Ganancia Libre, después de la Reserva del 20%</strong>.</span>
+                                </td>
+                                <td class="p-6 border-l border-white/5 text-[9px] leading-loose">
+                                    <span class="text-white font-black uppercase text-[8px]">Fondo Integral (20%):</span> <span class="text-emerald-400 font-bold">$46.000</span> <br>
+                                    Director IP (60%): <span class="text-purple-300 font-bold">$110.400</span> <br>
+                                    Directora G. (40%): <span class="text-blue-300 font-bold">$73.600</span>
+                                </td>
+                                <td class="p-6 border-l border-white/5 text-[9px] leading-loose">
+                                    <span class="text-white font-black uppercase text-[8px]">Fondo Integral (20%):</span> <span class="text-emerald-400 font-bold">$72.000</span> <br>
+                                    Director IP (60%): <span class="text-purple-300 font-bold">$172.800</span> <br>
+                                    Directora G. (40%): <span class="text-blue-300 font-bold">$115.200</span>
+                                </td>
+                                <td class="p-6 border-l border-white/5 text-[9px] leading-loose">
+                                    <span class="text-white font-black uppercase text-[8px]">Fondo Integral (20%):</span> <span class="text-emerald-400 font-bold">$122.000</span> <br>
+                                    Director IP (60%): <span class="text-purple-300 font-bold">$292.800</span> <br>
+                                    Directora G. (40%): <span class="text-blue-300 font-bold">$195.200</span>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+                <!-- EXPLICACIÓN DE FONDOS -->
+                <div class="p-6 bg-slate-950 text-[10px] text-slate-400 border-t border-white/5">
+                    <strong>*Fondo Integral de Agencia:</strong> Provisión fiscal destinada para impuestos, IVA, Renta y capital de reinversión para escalar la estructura tecnológica.
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ENTREGABLES PREMIUM & SLA DE REVISIONES -->
+    <section class="py-24 max-w-7xl mx-auto px-6 border-b border-white/5">
+        <div class="flex items-center space-x-6 mb-16 justify-center">
+            <div class="h-px w-16 bg-gradient-to-l from-blue-500 to-transparent"></div>
+            <h2 class="text-xs font-black uppercase tracking-[0.5em] text-slate-500 text-center">Entregables Premium & SLA de Revisiones</h2>
+            <div class="h-px w-16 bg-gradient-to-r from-blue-500 to-transparent"></div>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-10">
+            <!-- Tarjeta Esencial -->
+            <div class="glass-card p-6 rounded-2xl border-t-2 border-emerald-500 flex flex-col h-full">
+                <h4 class="text-emerald-400 font-black uppercase text-xs mb-4 tracking-widest text-center">Plan Esencial</h4>
+                <div class="h-px w-full bg-gradient-to-r from-transparent via-white/10 to-transparent mb-4"></div>
+                <ul class="space-y-4 text-xs text-slate-300 flex-1">
+                    <li class="flex items-start"><i class="fa-solid fa-check text-emerald-400 mt-1 mr-3 text-[10px]"></i> <span class="leading-relaxed">Diseño y redacción de guiones</span></li>
+                    <li class="flex items-start"><i class="fa-solid fa-check text-emerald-400 mt-1 mr-3 text-[10px]"></i> <span class="leading-relaxed font-bold text-white">4 Videos IA High-Ticket</span></li>
+                    <li class="flex items-start"><i class="fa-solid fa-check text-emerald-400 mt-1 mr-3 text-[10px]"></i> <span class="leading-relaxed">Edición Rítmica</span></li>
+                    <li class="flex items-start"><i class="fa-solid fa-check text-emerald-400 mt-1 mr-3 text-[10px]"></i> <span class="leading-relaxed">1 Ronda de Ajustes Visuales</span></li>
+                </ul>
+            </div>
+
+            <!-- Tarjeta Profesional (Ancla) -->
+            <div class="glass-card p-6 rounded-2xl border-t-2 border-blue-500 transform md:-translate-y-4 shadow-xl shadow-blue-500/10 flex flex-col h-full relative">
+                <div class="text-center mb-4">
+                    <div class="text-[8px] bg-blue-500 text-white font-black uppercase px-2 py-1 rounded-full inline-block mb-2 tracking-widest shadow-lg">Plan Ancla</div>
+                    <h4 class="text-blue-400 font-black uppercase text-xs tracking-widest">Plan Profesional</h4>
+                </div>
+                <div class="h-px w-full bg-gradient-to-r from-transparent via-white/10 to-transparent mb-4"></div>
+                <ul class="space-y-4 text-xs text-slate-300 flex-1">
+                    <li class="flex items-start"><i class="fa-solid fa-check text-blue-400 mt-1 mr-3 text-[10px]"></i> <span class="leading-relaxed">Diseño y redacción de guiones</span></li>
+                    <li class="flex items-start"><i class="fa-solid fa-check text-blue-400 mt-1 mr-3 text-[10px]"></i> <span class="leading-relaxed font-bold text-white">8 Videos IA High-Ticket</span></li>
+                    <li class="flex items-start"><i class="fa-solid fa-check text-blue-400 mt-1 mr-3 text-[10px]"></i> <span class="leading-relaxed">Diseño Sonoro y B-roll Dinámico</span></li>
+                    <li class="flex items-start"><i class="fa-solid fa-check text-blue-400 mt-1 mr-3 text-[10px]"></i> <span class="leading-relaxed">Hasta 2 Rondas de Ajustes Visuales</span></li>
+                </ul>
+            </div>
+
+            <!-- Tarjeta Corporativo -->
+            <div class="glass-card p-6 rounded-2xl border-t-2 border-amber-500 flex flex-col h-full">
+                <h4 class="text-amber-400 font-black uppercase text-xs mb-4 tracking-widest text-center">Plan Corporativo</h4>
+                <div class="h-px w-full bg-gradient-to-r from-transparent via-white/10 to-transparent mb-4"></div>
+                <ul class="space-y-4 text-xs text-slate-300 flex-1">
+                    <li class="flex items-start"><i class="fa-solid fa-check text-amber-400 mt-1 mr-3 text-[10px]"></i> <span class="leading-relaxed">Estructuración narrativa</span></li>
+                    <li class="flex items-start"><i class="fa-solid fa-check text-amber-400 mt-1 mr-3 text-[10px]"></i> <span class="leading-relaxed font-bold text-white">15 Videos IA High-Ticket</span></li>
+                    <li class="flex items-start"><i class="fa-solid fa-check text-amber-400 mt-1 mr-3 text-[10px]"></i> <span class="leading-relaxed">Color Grading Cinemático</span></li>
+                    <li class="flex items-start"><i class="fa-solid fa-check text-amber-400 mt-1 mr-3 text-[10px]"></i> <span class="leading-relaxed">Hasta 3 Rondas de Ajustes Visuales</span></li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Banner Info Adicional SLA -->
+        <div class="bg-blue-900/20 border border-blue-500/30 rounded-2xl p-6 flex flex-col md:flex-row items-center justify-between">
+            <div class="flex items-center mb-4 md:mb-0">
+                <i class="fa-solid fa-clock-rotate-left text-blue-400 text-2xl mr-4"></i>
+                <div>
+                    <h5 class="text-white font-black text-sm uppercase">Tiempos de Entrega Estándar</h5>
+                    <p class="text-xs text-slate-400">Las entregas de cualquier ajuste se realizarán entre <strong class="text-blue-300">24 y 72 horas hábiles</strong>.</p>
+                </div>
+            </div>
+            <div class="bg-slate-900 px-6 py-3 rounded-xl border border-white/5 text-center">
+                <span class="block text-[10px] font-black text-slate-500 uppercase tracking-widest mb-1">Excedentes / Hora Extra</span>
+                <span class="text-lg font-black text-white">$50.000 COP</span>
+                <p class="text-[8px] text-slate-400 mt-1 italic">($25k Editor / $25k Ganancia Bruta Agencia)</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- PROGRAMA DE EMBAJADORES (VIP) -->
+    <section class="py-32 bg-slate-950 relative border-b border-white/10 overflow-hidden" id="brand-ambassador">
+        <div class="absolute inset-0 bg-[radial-gradient(circle_at_center,_rgba(245,158,11,0.05),_transparent)]"></div>
+        <div class="max-w-7xl mx-auto px-6">
+            
+            <!-- VIP Header -->
+            <div class="text-center mb-20 relative z-10">
+                <div class="mb-4 p-1 px-4 bg-amber-500/10 border border-amber-500/30 rounded-full inline-flex items-center space-x-2">
+                    <i class="fa-solid fa-crown text-amber-400 text-[10px]"></i>
+                    <span class="text-[10px] font-black uppercase tracking-widest text-amber-500">Política de Adquisición B2B</span>
+                </div>
+                <h2 class="text-4xl md:text-6xl font-black text-white tracking-tighter uppercase leading-none">
+                    Programa de <br><span class="text-amber-500">Embajadores de Marca</span>
+                </h2>
+                <p class="text-lg text-slate-400 max-w-3xl mx-auto mt-6 italic">
+                    Una beca estratégica (No un descuento comercial). Diseñado exclusivamente para convertir a empresas de alto perfil en "Marcas Vitrina" a cambio de material probatorio y referidos.
+                </p>
+            </div>
+
+            <!-- Criterios de Elegibilidad -->
+            <h3 class="text-xs font-black uppercase tracking-[0.5em] text-slate-500 text-center mb-10 relative z-10">Filtro de Admisión Estricto</h3>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-24 relative z-10">
+                <div class="glass-card p-8 rounded-3xl neon-border-vip">
+                    <i class="fa-solid fa-gem text-3xl text-amber-400 mb-6 block"></i>
+                    <h4 class="text-white font-black uppercase text-sm mb-3">Prestigio & Estética</h4>
+                    <p class="text-xs text-slate-400 leading-relaxed">
+                        La marca debe tener una identidad visual sólida y un modelo de negocio que se beneficie visualmente de la Inteligencia Artificial.
+                    </p>
+                </div>
+                <div class="glass-card p-8 rounded-3xl neon-border-vip">
+                    <i class="fa-solid fa-network-wired text-3xl text-amber-400 mb-6 block"></i>
+                    <h4 class="text-white font-black uppercase text-sm mb-3">Network B2B</h4>
+                    <p class="text-xs text-slate-400 leading-relaxed">
+                        Relaciones demostrables con gerentes o dueños de negocios que puedan convertirse en futuros clientes a tarifa completa.
+                    </p>
+                </div>
+                <div class="glass-card p-8 rounded-3xl neon-border-vip">
+                    <i class="fa-solid fa-bullhorn text-3xl text-amber-400 mb-6 block"></i>
+                    <h4 class="text-white font-black uppercase text-sm mb-3">Disposición a la Exposición</h4>
+                    <p class="text-xs text-slate-400 leading-relaxed">
+                        El cliente debe estar dispuesto a ser utilizado públicamente como caso de éxito corporativo en los canales de la Agencia.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Estructura Financiera "Al Costo" -->
+            <div class="glass-card rounded-[3rem] p-1 border border-amber-500/20 mb-24 relative z-10 shadow-[0_0_50px_rgba(245,158,11,0.1)]">
+                <div class="bg-slate-900/80 rounded-[2.8rem] p-8 md:p-16">
+                    <div class="flex flex-col lg:flex-row justify-between items-center mb-12 border-b border-white/10 pb-10 gap-8">
+                        <div>
+                            <h3 class="text-3xl font-black text-white uppercase tracking-tighter mb-2">Operación "Al Costo" Protegido</h3>
+                            <p class="text-sm text-slate-400">Aplicable exclusivamente sobre el <strong>Plan Profesional</strong> (8 videos/mes).</p>
+                        </div>
+                        <div class="text-center lg:text-right flex flex-col items-center lg:items-end">
+                            <span class="text-slate-500 line-through text-2xl font-bold decoration-red-500/50">~~$1.900.000~~</span>
+                            <span class="text-amber-500 font-black text-5xl md:text-6xl tracking-tighter my-2">$1.500.000 <span class="text-xl">COP</span></span>
+                            <div class="bg-amber-500 text-slate-950 font-black px-6 py-2 rounded-full uppercase text-[10px] animate-pulse tracking-widest mt-2">
+                                Fase 0 (Setup $350k): 100% Exonerada
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 text-center">
+                        <div class="p-6 bg-white/5 rounded-2xl border border-white/5">
+                            <span class="block text-[10px] font-black uppercase tracking-widest text-purple-400 mb-2">Canon Tech</span>
+                            <span class="text-xl font-black text-white">$350.000</span>
+                            <p class="text-[9px] text-slate-400 mt-2 italic">Licenciamiento IP intocable</p>
+                        </div>
+                        <div class="p-6 bg-white/5 rounded-2xl border border-white/5">
+                            <span class="block text-[10px] font-black uppercase tracking-widest text-slate-400 mb-2">Editor (40h)</span>
+                            <span class="text-xl font-black text-white">$1.000.000</span>
+                            <p class="text-[9px] text-slate-400 mt-2 italic">Presupuesto blindado ($25k/h)</p>
+                        </div>
+                        <div class="p-6 bg-white/5 rounded-2xl border border-white/5">
+                            <span class="block text-[10px] font-black uppercase tracking-widest text-blue-400 mb-2">Gestión Diana</span>
+                            <span class="text-xl font-black text-white">$150.000</span>
+                            <p class="text-[9px] text-slate-400 mt-2 italic">10% intocable s/ $1.5M</p>
+                        </div>
+                        <div class="p-6 bg-amber-500/10 rounded-2xl border border-amber-500/30">
+                            <span class="block text-[10px] font-black uppercase tracking-widest text-amber-500 mb-2">Profit Agencia</span>
+                            <span class="text-xl font-black text-amber-400">$0 COP</span>
+                            <p class="text-[9px] text-slate-400 mt-2 italic">Inversión directa en MKT</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Términos de Intercambio -->
+            <div class="relative z-10">
+                <h3 class="text-xs font-black uppercase tracking-[0.5em] text-amber-500 mb-8 text-center">Términos del Intercambio</h3>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                    <div class="glass-card p-6 rounded-2xl flex items-start space-x-4 border border-white/5">
+                        <i class="fa-solid fa-circle-check text-amber-500 text-xl mt-1"></i>
+                        <div>
+                            <h4 class="text-white font-bold text-sm uppercase">Derechos de Vitrina (Showcase)</h4>
+                            <p class="text-xs text-slate-400 mt-1 leading-relaxed">Autorización perpetua para utilizar los videos y métricas en nuestro portafolio público.</p>
+                        </div>
+                    </div>
+                    <div class="glass-card p-6 rounded-2xl flex items-start space-x-4 border border-white/5">
+                        <i class="fa-solid fa-circle-check text-amber-500 text-xl mt-1"></i>
+                        <div>
+                            <h4 class="text-white font-bold text-sm uppercase">Testimonio de Rendimiento</h4>
+                            <p class="text-xs text-slate-400 mt-1 leading-relaxed">A los 90 días, el cliente grabará una reseña documentando su experiencia y retorno de inversión.</p>
+                        </div>
+                    </div>
+                    <div class="glass-card p-6 rounded-2xl flex items-start space-x-4 border border-white/5">
+                        <i class="fa-solid fa-circle-check text-amber-500 text-xl mt-1"></i>
+                        <div>
+                            <h4 class="text-white font-bold text-sm uppercase">Programa de Referidos B2B</h4>
+                            <p class="text-xs text-slate-400 mt-1 leading-relaxed">Presentaciones comerciales directas con un mínimo de 3 gerentes/dueños de su red.</p>
+                        </div>
+                    </div>
+                    <div class="glass-card p-6 rounded-2xl flex items-start space-x-4 border border-white/5">
+                        <i class="fa-solid fa-circle-check text-amber-500 text-xl mt-1"></i>
+                        <div>
+                            <h4 class="text-white font-bold text-sm uppercase">Permanencia Mínima (3 Meses)</h4>
+                            <p class="text-xs text-slate-400 mt-1 leading-relaxed">Si cancela antes, se emitirá una factura retroactiva por los $350.000 COP del Setup exonerado.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+        </div>
+    </section>
+
+    <!-- CUSTODIA DIGITAL Y TÉRMINOS DE SERVICIO -->
+    <section class="py-24 bg-slate-950 border-b border-white/5">
+        <div class="max-w-6xl mx-auto px-6">
+            <div class="flex flex-col items-center mb-16 text-center">
+                <i class="fa-solid fa-shield-halved text-emerald-500 text-4xl mb-4"></i>
+                <h2 class="text-3xl font-black text-white tracking-tighter uppercase">Custodia Digital y Términos de Servicio</h2>
+                <p class="text-slate-500 text-xs font-bold uppercase tracking-[0.3em] mt-2">Protocolos Institucionales de Seguridad de Activos</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- IP -->
+                <div class="glass-card p-8 rounded-2xl neon-border-alert border-t-emerald-500 shadow-none">
+                    <i class="fa-solid fa-user-lock text-emerald-400 text-3xl mb-4"></i>
+                    <h4 class="text-white font-black uppercase text-sm mb-3">Propiedad Intelectual</h4>
+                    <p class="text-xs text-slate-400 leading-relaxed italic">
+                        El cliente es dueño de su imagen pública y de los videos finales entregados (mp4). <strong>La Agencia mantiene la propiedad exclusiva</strong> de los modelos de red neuronal, perfiles de síntesis de voz y arquitectura de prompts.
+                    </p>
+                </div>
+                <!-- Hibernación -->
+                <div class="glass-card p-8 rounded-2xl border border-white/10">
+                    <i class="fa-solid fa-snowflake text-blue-400 text-3xl mb-4"></i>
+                    <h4 class="text-white font-black uppercase text-sm mb-3">Protocolo de Hibernación</h4>
+                    <p class="text-xs text-slate-400 leading-relaxed italic">
+                        Si un cliente pausa su suscripción, su clon digital entra en hibernación segura en nuestros servidores por un período <strong>máximo de 90 días calendario</strong>.
+                    </p>
+                </div>
+                <!-- Borrado -->
+                <div class="glass-card p-8 rounded-2xl neon-border-alert">
+                    <i class="fa-solid fa-server text-red-400 text-3xl mb-4"></i>
+                    <h4 class="text-white font-black uppercase text-sm mb-3">Borrado de Datos (90 Días)</h4>
+                    <p class="text-xs text-slate-400 leading-relaxed italic">
+                        Pasados los 90 días de inactividad, <strong>se eliminan permanentemente</strong> los modelos neuronales para liberar servidores. Para reingresar, el cliente debe pagar nuevamente la Fase 0 completa.
+                    </p>
+                </div>
+            </div>
+            
+            <div class="mt-8 text-center">
+                <p class="text-[10px] text-slate-500 font-bold uppercase tracking-widest"><i class="fa-solid fa-circle-info mr-1"></i> Indexación: La Agencia ajustará anualmente los precios frente a inflación o fluctuaciones del dólar en software IA.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- GOBERNANZA DIRECTIVA -->
+    <section class="py-24 max-w-7xl mx-auto px-6">
+        <div class="flex items-center space-x-6 mb-16">
+            <h2 class="text-xs font-black uppercase tracking-[0.5em] text-slate-500">Gobernanza y Estructura de Roles</h2>
+            <div class="h-px flex-1 bg-gradient-to-r from-white/20 to-transparent"></div>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-10">
+            <!-- Director de Arquitectura & IP -->
+            <div class="glass-card p-10 rounded-3xl neon-border-tech relative group overflow-hidden">
+                <i class="fa-solid fa-server text-purple-500/10 text-8xl absolute -top-4 -right-4"></i>
+                <h3 class="text-purple-400 text-[10px] font-black uppercase tracking-widest mb-4">Socio Fundador</h3>
+                <h4 class="text-2xl font-black text-white mb-4 leading-tight uppercase">Director de Arquitectura & IP</h4>
+                <p class="text-sm text-slate-400 leading-relaxed mb-8">
+                    Es el cerebro del ecosistema, dueño de la Propiedad Intelectual, encargado de los prompts maestros y del nivel técnico de élite. Asegura que la calidad técnica sea de nivel cine.
+                </p>
+                <div class="space-y-2 pt-6 border-t border-white/10">
+                    <p class="text-[10px] font-black uppercase text-purple-300 flex justify-between">
+                        <span>Ingresos por IP:</span> <span>Excedente del Canon Tecnológico</span>
+                    </p>
+                    <p class="text-[10px] font-black uppercase text-slate-200 flex justify-between">
+                        <span>Reparto de Utilidades:</span> <span>60% de la Ganancia Libre</span>
+                    </p>
+                    <p class="text-[10px] font-black uppercase text-slate-500 flex justify-between">
+                        <span>Adicionales:</span> <span>Pagos opcionales por Setup (Fase 0)</span>
+                    </p>
+                </div>
+            </div>
+
+            <!-- Directora de Cuentas & Crecimiento -->
+            <div class="glass-card p-10 rounded-3xl neon-border-sales relative group overflow-hidden">
+                <i class="fa-solid fa-chess-queen text-blue-500/10 text-8xl absolute -top-4 -right-4"></i>
+                <h3 class="text-blue-400 text-[10px] font-black uppercase tracking-widest mb-4">Socia Gestora</h3>
+                <h4 class="text-2xl font-black text-white mb-4 leading-tight uppercase">Directora de Cuentas & Crecimiento</h4>
+                <p class="text-sm text-slate-400 leading-relaxed mb-8">
+                    Motor de expansión B2B, cierre de ventas High-Ticket y Customer Success, sin carga técnica. Gestiona la estrategia para asegurar la retención de cada marca en el ecosistema.
+                </p>
+                <div class="space-y-2 pt-6 border-t border-white/10">
+                    <p class="text-[10px] font-black uppercase text-blue-300 flex justify-between">
+                        <span>Comisión de Gestión:</span> <span>10% Mensual Recurrente</span>
+                    </p>
+                    <p class="text-[10px] font-black uppercase text-slate-200 flex justify-between">
+                        <span>Dividendos de Socia:</span> <span>40% de la Ganancia Libre</span>
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FLUJO DE TRABAJO Y GOBERNANZA OPERATIVA -->
+    <section class="py-24 bg-slate-900/30 border-y border-white/5 relative overflow-hidden">
+        <div class="absolute inset-0 bg-[radial-gradient(circle_at_center,_rgba(255,255,255,0.02),_transparent)]"></div>
+        <div class="max-w-7xl mx-auto px-6 relative z-10">
+            <div class="flex items-center justify-center space-x-6 mb-16">
+                <div class="h-px w-24 bg-gradient-to-l from-white/20 to-transparent hidden md:block"></div>
+                <div class="text-center">
+                    <h2 class="text-3xl font-black text-white uppercase tracking-tighter mb-2">Flujo de Trabajo Operativo</h2>
+                    <p class="text-[10px] font-black uppercase tracking-[0.5em] text-slate-500">Separación Estricta de Funciones para Máxima Escalabilidad</p>
+                </div>
+                <div class="h-px w-24 bg-gradient-to-r from-white/20 to-transparent hidden md:block"></div>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-10">
+                <!-- Columna Izquierda (Azul/Sales) -->
+                <div class="glass-card p-10 md:p-12 rounded-[2.5rem] neon-border-sales relative overflow-hidden">
+                    <div class="absolute top-0 right-0 w-64 h-64 bg-blue-500/5 rounded-full blur-3xl pointer-events-none"></div>
+                    <div class="flex flex-col md:flex-row items-start md:items-center space-y-4 md:space-y-0 md:space-x-5 mb-10 border-b border-white/10 pb-8">
+                        <div class="w-16 h-16 bg-blue-500/10 rounded-2xl flex items-center justify-center border border-blue-500/20 shrink-0">
+                            <i class="fa-solid fa-chart-line text-blue-400 text-3xl"></i>
+                        </div>
+                        <div>
+                            <h3 class="text-xl font-black uppercase tracking-widest text-white leading-tight">Dirección Comercial</h3>
+                            <span class="text-[11px] font-bold text-blue-400 uppercase tracking-widest block mt-1">Y Gestión de Cuentas</span>
+                        </div>
+                    </div>
+                    <ul class="space-y-8 relative z-10">
+                        <li class="flex items-start space-x-5 group">
+                            <div class="mt-1 w-10 h-10 rounded-full bg-blue-500/10 flex items-center justify-center border border-blue-500/20 shrink-0 group-hover:bg-blue-500/20 transition-colors">
+                                <i class="fa-solid fa-handshake text-blue-400 text-sm"></i>
+                            </div>
+                            <div>
+                                <strong class="text-slate-200 text-sm font-black uppercase tracking-widest block mb-2">Adquisición y Negociación High-Ticket</strong>
+                                <p class="text-[11px] text-slate-400 leading-relaxed italic">Prospección estratégica, calificación de leads empresariales (Filtro B2B), presentación de la arquitectura de servicios y cierre de contratos.</p>
+                            </div>
+                        </li>
+                        <li class="flex items-start space-x-5 group">
+                            <div class="mt-1 w-10 h-10 rounded-full bg-blue-500/10 flex items-center justify-center border border-blue-500/20 shrink-0 group-hover:bg-blue-500/20 transition-colors">
+                                <i class="fa-solid fa-folder-open text-blue-400 text-sm"></i>
+                            </div>
+                            <div>
+                                <strong class="text-slate-200 text-sm font-black uppercase tracking-widest block mb-2">Onboarding Corporativo</strong>
+                                <p class="text-[11px] text-slate-400 leading-relaxed italic">Ejecución de la auditoría inicial de marca. Recopilación estructurada de activos digitales (manuales de identidad visual, tipografías corporativas, paletas de color y accesos).</p>
+                            </div>
+                        </li>
+                        <li class="flex items-start space-x-5 group">
+                            <div class="mt-1 w-10 h-10 rounded-full bg-blue-500/10 flex items-center justify-center border border-blue-500/20 shrink-0 group-hover:bg-blue-500/20 transition-colors">
+                                <i class="fa-solid fa-user-tie text-blue-400 text-sm"></i>
+                            </div>
+                            <div>
+                                <strong class="text-slate-200 text-sm font-black uppercase tracking-widest block mb-2">Gestión de Cuentas (Account Management)</strong>
+                                <p class="text-[11px] text-slate-400 leading-relaxed italic">Actuar como la única interfaz de comunicación con el cliente. Garantizar la experiencia VIP y el cumplimiento del cronograma de entregas.</p>
+                            </div>
+                        </li>
+                        <li class="flex items-start space-x-5 group">
+                            <div class="mt-1 w-10 h-10 rounded-full bg-blue-500/10 flex items-center justify-center border border-blue-500/20 shrink-0 group-hover:bg-blue-500/20 transition-colors">
+                                <i class="fa-solid fa-filter text-blue-400 text-sm"></i>
+                            </div>
+                            <div>
+                                <strong class="text-slate-200 text-sm font-black uppercase tracking-widest block mb-2">Traducción Técnica y Control de Calidad</strong>
+                                <p class="text-[11px] text-slate-400 leading-relaxed italic">Contención del feedback subjetivo. Recepción de solicitudes y conversión en "Órdenes de Trabajo Técnicas" estructuradas (bloqueando audios o directrices ambiguas).</p>
+                            </div>
+                        </li>
+                        <li class="flex items-start space-x-5 group">
+                            <div class="mt-1 w-10 h-10 rounded-full bg-blue-500/10 flex items-center justify-center border border-blue-500/20 shrink-0 group-hover:bg-blue-500/20 transition-colors">
+                                <i class="fa-solid fa-file-invoice-dollar text-blue-400 text-sm"></i>
+                            </div>
+                            <div>
+                                <strong class="text-slate-200 text-sm font-black uppercase tracking-widest block mb-2">Gestión Financiera de Cartera</strong>
+                                <p class="text-[11px] text-slate-400 leading-relaxed italic">Emisión de facturas, control del recaudo mensual recurrente y seguimiento de renovaciones o upsells.</p>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Columna Derecha (Púrpura/Tech) -->
+                <div class="glass-card p-10 md:p-12 rounded-[2.5rem] neon-border-tech relative overflow-hidden">
+                    <div class="absolute top-0 left-0 w-64 h-64 bg-purple-500/5 rounded-full blur-3xl pointer-events-none"></div>
+                    <div class="flex flex-col md:flex-row items-start md:items-center space-y-4 md:space-y-0 md:space-x-5 mb-10 border-b border-white/10 pb-8">
+                        <div class="w-16 h-16 bg-purple-500/10 rounded-2xl flex items-center justify-center border border-purple-500/20 shrink-0">
+                            <i class="fa-solid fa-microchip text-purple-400 text-3xl"></i>
+                        </div>
+                        <div>
+                            <h3 class="text-xl font-black uppercase tracking-widest text-white leading-tight">Dirección de Arquitectura IA</h3>
+                            <span class="text-[11px] font-bold text-purple-400 uppercase tracking-widest block mt-1">Y Posproducción</span>
+                        </div>
+                    </div>
+                    <ul class="space-y-8 relative z-10">
+                        <li class="flex items-start space-x-5 group">
+                            <div class="mt-1 w-10 h-10 rounded-full bg-purple-500/10 flex items-center justify-center border border-purple-500/20 shrink-0 group-hover:bg-purple-500/20 transition-colors">
+                                <i class="fa-solid fa-fingerprint text-purple-400 text-sm"></i>
+                            </div>
+                            <div>
+                                <strong class="text-slate-200 text-sm font-black uppercase tracking-widest block mb-2">Ingeniería de Identidad (Setup Fase 0)</strong>
+                                <p class="text-[11px] text-slate-400 leading-relaxed italic">Entrenamiento de modelos de voz neuronal, calibración de avatares digitales y diseño de la arquitectura de prompts maestros exclusivos para cada marca.</p>
+                            </div>
+                        </li>
+                        <li class="flex items-start space-x-5 group">
+                            <div class="mt-1 w-10 h-10 rounded-full bg-purple-500/10 flex items-center justify-center border border-purple-500/20 shrink-0 group-hover:bg-purple-500/20 transition-colors">
+                                <i class="fa-solid fa-bolt text-purple-400 text-sm"></i>
+                            </div>
+                            <div>
+                                <strong class="text-slate-200 text-sm font-black uppercase tracking-widest block mb-2">Renderizado Sintético</strong>
+                                <p class="text-[11px] text-slate-400 leading-relaxed italic">Ejecución técnica de los guiones aprobados a través de motores de Inteligencia Artificial (HeyGen, ElevenLabs, etc.), asegurando sincronización labial y expresividad.</p>
+                            </div>
+                        </li>
+                        <li class="flex items-start space-x-5 group">
+                            <div class="mt-1 w-10 h-10 rounded-full bg-purple-500/10 flex items-center justify-center border border-purple-500/20 shrink-0 group-hover:bg-purple-500/20 transition-colors">
+                                <i class="fa-solid fa-film text-purple-400 text-sm"></i>
+                            </div>
+                            <div>
+                                <strong class="text-slate-200 text-sm font-black uppercase tracking-widest block mb-2">Manufactura y Edición Cinemática</strong>
+                                <p class="text-[11px] text-slate-400 leading-relaxed italic">Supervisión y/o ejecución del montaje audiovisual. Integración de tomas de apoyo (B-roll premium), diseño sonoro, subtitulación dinámica y ritmo narrativo.</p>
+                            </div>
+                        </li>
+                        <li class="flex items-start space-x-5 group">
+                            <div class="mt-1 w-10 h-10 rounded-full bg-purple-500/10 flex items-center justify-center border border-purple-500/20 shrink-0 group-hover:bg-purple-500/20 transition-colors">
+                                <i class="fa-solid fa-check-double text-purple-400 text-sm"></i>
+                            </div>
+                            <div>
+                                <strong class="text-slate-200 text-sm font-black uppercase tracking-widest block mb-2">Mastering y Control de Calidad (QA)</strong>
+                                <p class="text-[11px] text-slate-400 leading-relaxed italic">Corrección de color (Color Grading), limpieza manual de artefactos visuales generados por la IA y exportación en alta fidelidad.</p>
+                            </div>
+                        </li>
+                        <li class="flex items-start space-x-5 group">
+                            <div class="mt-1 w-10 h-10 rounded-full bg-purple-500/10 flex items-center justify-center border border-purple-500/20 shrink-0 group-hover:bg-purple-500/20 transition-colors">
+                                <i class="fa-solid fa-cloud-arrow-up text-purple-400 text-sm"></i>
+                            </div>
+                            <div>
+                                <strong class="text-slate-200 text-sm font-black uppercase tracking-widest block mb-2">Custodia de Archivos</strong>
+                                <p class="text-[11px] text-slate-400 leading-relaxed italic">Gestión del almacenamiento en la nube interna y transferencia de los entregables finales a la Dirección de Cuentas para su distribución.</p>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- LA UNIDAD OPERATIVA EXTERNA & PROTOCOLO DE MANUFACTURA PREMIUM (5 HORAS) -->
+    <section class="py-24 max-w-7xl mx-auto px-6">
+        
+        <!-- Bloque 1: Presupuesto Unidad Operativa -->
+        <div class="glass-card p-8 rounded-3xl neon-border-ops relative bg-slate-900/40 flex flex-col md:flex-row items-center gap-8 mb-16">
+            <div class="p-6 bg-slate-950 rounded-2xl border border-white/10">
+                <i class="fa-solid fa-user-gear text-slate-500 text-4xl"></i>
+            </div>
+            <div class="flex-1">
+                <h3 class="text-slate-500 text-[10px] font-black uppercase tracking-widest mb-2">Unidad Operativa Externa</h3>
+                <h4 class="text-xl font-black text-white mb-4 uppercase">Artesanía Digital (El Editor)</h4>
+                <p class="text-sm text-slate-400 leading-relaxed max-w-2xl">
+                    Rol de ejecución técnica (montaje manual, limpieza de IA, B-roll). Estructura delegable mediante presupuesto protegido para mantener la calidad sin comprometer el tiempo de los socios.
+                </p>
+            </div>
+            <div class="text-right">
+                <span class="text-[10px] font-black uppercase text-slate-500 block mb-1">Presupuesto Blindado</span>
+                <span class="text-2xl font-black text-white">$25.000 <span class="text-xs text-slate-500">COP / h</span></span>
+            </div>
+        </div>
+
+        <!-- Bloque 2: Protocolo 5 Horas -->
+        <div class="flex items-center justify-center space-x-4 mb-16">
+            <div class="h-px w-12 bg-slate-700"></div>
+            <h3 class="text-xs font-black uppercase tracking-[0.5em] text-slate-500 text-center">Protocolo de Manufactura Premium (5 Horas)</h3>
+            <div class="h-px w-12 bg-slate-700"></div>
+        </div>
+        <p class="text-center text-sm text-slate-400 mb-10 max-w-2xl mx-auto italic">
+            Para justificar el costo operativo, cada video tiene un tiempo estandarizado de 5 horas de trabajo manual, con un costo base de $125.000 COP por pieza.
+        </p>
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-6">
+            <div class="p-6 bg-slate-900 border border-white/5 rounded-2xl relative overflow-hidden">
+                <div class="seal-premium absolute top-2 right-2">Norma Premium</div>
+                <span class="text-blue-400 font-black text-2xl mb-2 block tracking-tighter">1.5h</span>
+                <p class="text-[10px] font-bold text-white uppercase mb-2 tracking-widest">Pre-Producción</p>
+                <p class="text-[10px] text-slate-400 italic">Guion y diseño de escenario.</p>
+            </div>
+            <div class="p-6 bg-slate-900 border border-white/5 rounded-2xl relative overflow-hidden">
+                <div class="seal-premium absolute top-2 right-2">Norma Premium</div>
+                <span class="text-blue-400 font-black text-2xl mb-2 block tracking-tighter">1.0h</span>
+                <p class="text-[10px] font-bold text-white uppercase mb-2 tracking-widest">Motores IA</p>
+                <p class="text-[10px] text-slate-400 italic">Renderizado y sincronización labial.</p>
+            </div>
+            <div class="p-6 bg-slate-900 border border-white/5 rounded-2xl relative overflow-hidden">
+                <div class="seal-premium absolute top-2 right-2">Norma Premium</div>
+                <span class="text-blue-400 font-black text-2xl mb-2 block tracking-tighter">1.5h</span>
+                <p class="text-[10px] font-bold text-white uppercase mb-2 tracking-widest">Edición</p>
+                <p class="text-[10px] text-slate-400 italic">Corte rítmico, B-roll y música.</p>
+            </div>
+            <div class="p-6 bg-slate-900 border border-white/5 rounded-2xl relative overflow-hidden">
+                <div class="seal-premium absolute top-2 right-2">Norma Premium</div>
+                <span class="text-blue-400 font-black text-2xl mb-2 block tracking-tighter">0.5h</span>
+                <p class="text-[10px] font-bold text-white uppercase mb-2 tracking-widest">Limpieza</p>
+                <p class="text-[10px] text-slate-400 italic">Eliminación manual de defectos visuales IA.</p>
+            </div>
+            <div class="p-6 bg-slate-900 border border-white/5 rounded-2xl relative overflow-hidden">
+                <div class="seal-premium absolute top-2 right-2">Norma Premium</div>
+                <span class="text-blue-400 font-black text-2xl mb-2 block tracking-tighter">0.5h</span>
+                <p class="text-[10px] font-bold text-white uppercase mb-2 tracking-widest">Mastering</p>
+                <p class="text-[10px] text-slate-400 italic">Color-grading y revisión final.</p>
+            </div>
+        </div>
+
+    </section>
+
+    <!-- SOSTENIBILIDAD OPERATIVA (BLINDAJE FINAL) -->
+    <section class="py-24 max-w-6xl mx-auto px-6 text-center border-t border-white/5">
+        <h3 class="text-4xl font-black text-white mb-10 tracking-tight uppercase">Sostenibilidad Operativa</h3>
+        
+        <div class="glass-card p-12 rounded-[3rem] border-t-2 border-emerald-500 shadow-xl max-w-4xl mx-auto">
+            <div class="flex items-center justify-center mb-8 space-x-3 text-emerald-400">
+                <i class="fa-solid fa-lock text-2xl"></i>
+                <h4 class="text-xl font-black text-white uppercase tracking-tighter">Presupuesto de Manufactura Protegido</h4>
+            </div>
+            <p class="text-slate-400 leading-relaxed italic text-xl font-light text-balance">
+                "Este rubro operativo representa el <strong>seguro de vida institucional</strong> de los socios: garantiza que ante el escalamiento, la calidad se mantenga intacta mediante la delegación técnica, protegiendo siempre la ganancia de los dueños y el tiempo estratégico de la Dirección."
+            </p>
+        </div>
+    </section>
+
+    <!-- PROYECCIÓN DE CRECIMIENTO EXPONENCIAL -->
+    <section class="py-40 bg-slate-950 relative border-t border-white/10 overflow-hidden">
+        <div class="absolute inset-0 bg-gradient-to-br from-blue-500/5 to-emerald-500/5 blur-[120px] rounded-full"></div>
+        <div class="max-w-7xl mx-auto px-6 relative z-10 text-center">
+            <h2 class="text-5xl md:text-8xl font-black text-white tracking-tighter mb-20 uppercase leading-none italic">
+                Crecimiento <br><span class="text-blue-500">Exponencial</span>
+            </h2>
+            
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-20 items-center text-left">
+                <div class="space-y-12">
+                    <!-- Escenario 10 Pro -->
+                    <div class="p-10 glass-card rounded-[3rem] border-l-8 border-blue-500 shadow-2xl relative overflow-hidden">
+                        <div class="flex justify-between items-center mb-8">
+                            <span class="text-white font-black text-2xl uppercase tracking-tighter">Escenario: <span class="text-blue-400 italic">10 Cuentas Pro</span></span>
+                        </div>
+                        <div class="space-y-4 mb-10 text-sm">
+                            <div class="flex justify-between border-b border-white/5 pb-2 uppercase text-[10px] font-black">
+                                <span class="text-slate-400">Comisión de Gestión (10%)</span>
+                                <span class="text-white font-black">$1.900.000</span>
+                            </div>
+                            <div class="flex justify-between border-b border-white/5 pb-2 uppercase text-[10px] font-black">
+                                <span class="text-slate-400 italic">Dividendos de Socia (40%)</span>
+                                <span class="text-white font-black">$1.152.000</span>
+                            </div>
+                        </div>
+                        <div class="pt-8 border-t border-white/10 flex justify-between items-end">
+                            <span class="text-[11px] font-black uppercase text-slate-500 tracking-widest">Ingreso Mensual Acumulado</span>
+                            <span class="text-4xl font-black text-emerald-400 tracking-tighter">$3.052.000</span>
+                        </div>
+                    </div>
+
+                    <!-- Escenario Mix Estratégico -->
+                    <div class="p-10 glass-card rounded-[3rem] border-l-8 border-amber-500 shadow-2xl transform hover:scale-105 transition-all duration-500">
+                        <div class="flex justify-between items-center mb-8">
+                            <span class="text-white font-black text-2xl uppercase tracking-tighter">Mix Estratégico: <span class="text-amber-500 italic">10 Prof + 3 Corp</span></span>
+                        </div>
+                        <p class="text-sm text-slate-400 mb-8 italic text-balance">Superando los 5 millones mensuales mediante la gestión de 13 cuentas de alto impacto.</p>
+                        <div class="pt-8 border-t border-white/10 flex justify-between items-end">
+                            <span class="text-[11px] font-black uppercase text-slate-500 tracking-widest">Ingreso Mensual Acumulado</span>
+                            <span class="text-6xl font-black text-emerald-400 tracking-tighter">$5.017.000</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Bloque de Remuneración Final -->
+                <div class="bg-gradient-to-br from-blue-700 to-indigo-950 p-20 rounded-[5rem] text-center shadow-[0_0_60px_rgba(16,185,129,0.3)] border border-white/20">
+                    <div class="w-28 h-28 bg-white/10 rounded-full flex items-center justify-center mx-auto mb-12 border border-white/20 shadow-inner">
+                        <i class="fa-solid fa-gem text-6xl text-blue-100 animate-pulse"></i>
+                    </div>
+                    <h4 class="text-xs font-black text-blue-200 uppercase tracking-[0.5em] mb-6">Remuneración Directiva</h4>
+                    <span class="text-9xl font-black text-white tracking-tighter mb-6">$5.0M<span class="text-2xl">+</span></span>
+                    <p class="text-white/80 text-lg font-light leading-relaxed max-w-sm mx-auto italic text-balance">
+                        Ingreso ejecutivo basado en la gestión de activos y éxito de cartera. Este ingreso es <strong>acumulativo y recurrente</strong>.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CALL TO ACTION FINAL -->
+    <section class="py-32 bg-slate-900 relative border-t border-blue-500/30 text-center overflow-hidden">
+        <div class="absolute inset-0 bg-[radial-gradient(circle_at_center,_rgba(37,99,235,0.15),_transparent)]"></div>
+        <div class="max-w-4xl mx-auto px-6 relative z-10">
+            <div class="w-24 h-24 bg-blue-500/20 rounded-full flex items-center justify-center mx-auto mb-10 border border-blue-500/40 shadow-[0_0_50px_rgba(37,99,235,0.3)]">
+                <i class="fa-solid fa-rocket text-5xl text-blue-400 animate-bounce"></i>
+            </div>
+            <h2 class="text-5xl md:text-7xl font-black text-white tracking-tighter mb-8 uppercase">¿Lista para <span class="text-blue-500">iniciar?</span></h2>
+            <p class="text-xl md:text-2xl text-slate-300 mb-14 font-light italic">"El mercado no espera. Hagamos de esta estructura una realidad operativa y comercial."</p>
+            <button class="bg-gradient-to-r from-blue-600 to-blue-500 hover:from-blue-500 hover:to-blue-400 text-white font-black text-lg md:text-2xl py-6 px-12 md:px-16 rounded-full shadow-[0_0_40px_rgba(37,99,235,0.5)] hover:shadow-[0_0_60px_rgba(37,99,235,0.7)] transition-all duration-300 transform hover:-translate-y-2 tracking-widest uppercase border border-blue-400/50" onclick="alert('¡Iniciando despliegue operativo! Socios alineados y listos para ejecutar.')">
+                Aprobar Estructura e Iniciar Piloto
+            </button>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="py-20 bg-slate-950 text-center border-t border-white/5 opacity-40">
+        <p class="text-[10px] font-black text-slate-700 uppercase tracking-[0.8em]">
+            MASTER BUSINESS DOCUMENT &bull; BOGOTÁ, COLOMBIA &bull; MMXXV
+        </p>
+    </footer>
+
+</body>
+</html>
